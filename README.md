@@ -2,35 +2,38 @@
 
 # Sistema Integrado de Gestão Financeira
 
-Este repositório contém uma aplicação web desenvolvida para a disciplina de Laboratório de Banco de Dados, com foco na integração entre um banco de dados relacional (MySQL) e um banco NoSQL (MongoDB). O sistema foi projetado para demonstrar, de forma prática, conceitos essenciais de modelagem, normalização, regras automatizadas, autenticação e auditoria.
+Este repositório contém uma aplicação web desenvolvida para a disciplina de Laboratório de Banco de Dados. O projeto integra um banco de dados relacional (MySQL) e um banco NoSQL (MongoDB) com uma arquitetura moderna baseada em backend Java Spring Boot e frontend React.
+
+O sistema foi desenvolvido com foco em demonstrar, de forma prática, conceitos essenciais de bancos de dados, regras de negócio e integração entre tecnologias.
 
 ---
 
-##  Objetivo do Projeto
+## 🎯 Objetivo do Projeto
 
 Criar um sistema funcional de gestão financeira capaz de:
 
-- Registrar e organizar informações de empresas, produtos, vendas, clientes, fornecedores e insumos.
-- Aplicar recursos avançados de SGBDs (triggers, views, procedures, functions, índices, usuários e permissões).
-- Integrar dados estruturados e não estruturados por meio de duas tecnologias de banco de dados complementares.
+- Registrar e organizar informações de empresas, produtos, clientes, fornecedores, insumos e vendas.
+- Aplicar recursos avançados de SGBDs, como triggers, views, procedures, functions, índices e controle de acesso.
+- Utilizar simultaneamente bancos relacionais e não relacionais.
+- Registrar logs e operações críticas no MongoDB, garantindo auditoria e rastreabilidade.
 
 ---
 
-##  Arquitetura da Solução
+## 🏛 Arquitetura da Solução
 
-A aplicação foi desenvolvida com uma arquitetura moderna baseada em três camadas:
+A aplicação é baseada em três camadas:
 
-- **Frontend (React + TypeScript):** interface simples, modular e intuitiva.
-- **Backend (Java + Spring Boot):** API responsável pelas regras de negócio, autenticação e comunicação com os bancos.
+- **Frontend (React + TypeScript):** interface simples, modular e intuitiva.  
+- **Backend (Spring Boot):** API responsável pelas regras de negócio, autenticação e integração com os bancos.
 - **Bancos de Dados:**
-  - **MySQL:** armazenamento relacional principal.
-  - **MongoDB:** registro de logs e auditoria de operações.
+  - **MySQL:** armazenamento principal e modelagem relacional.
+  - **MongoDB:** registro de logs e eventos do sistema.
 
-Essa abordagem permite robustez, escalabilidade e clareza no fluxo de informações.
+Essa estrutura garante organização, segurança e bom desempenho do fluxo de informações.
 
 ---
 
-## Tecnologias Utilizadas
+## 🔧 Tecnologias Utilizadas
 
 ### Backend
 - Java 17  
@@ -49,31 +52,33 @@ Essa abordagem permite robustez, escalabilidade e clareza no fluxo de informaç�
 
 ---
 
-## Funcionalidades Principais
+## 📌 Funcionalidades Principais
 
-- Autenticação de usuários e controle de acesso por grupos.  
-- CRUD de entidades principais (empresas, produtos, vendas, clientes, fornecedores, insumos).  
-- Registro de vendas com validações automáticas.  
-- Emissão de comprovantes.  
-- Triggers, views, procedures e functions aplicadas ao MySQL.  
-- Geração automática de IDs personalizados.  
-- Logs completos no MongoDB para auditoria.
-
----
-
-## Modelagem do Banco de Dados
-
-O repositório contém:
-
-- **DER (Diagrama Entidade-Relacionamento)**  
-- Scripts SQL com criação de tabelas, índices, triggers, views e procedures  
-- Estrutura NoSQL para logs no MongoDB  
-
-O DER está disponível na pasta `/docs`.
+- Autenticação de usuários  
+- Controle de acesso baseado em grupos  
+- CRUD completo das entidades principais  
+- Registro e validação de vendas  
+- Emissão de comprovantes  
+- Triggers, views, procedures e functions aplicadas ao MySQL  
+- Geração personalizada de IDs  
+- Logs detalhados no MongoDB  
 
 ---
 
-## Equipe
+## 🗂 Modelagem do Banco de Dados
+
+O repositório inclui:
+
+- Diagrama Entidade-Relacionamento (DER)  
+- Scripts de criação e povoamento das tabelas  
+- Triggers, views, procedures e functions  
+- Estrutura de logs no MongoDB  
+
+O DER está localizado na pasta `/docs`.
+
+---
+
+## 👥 Equipe
 
 - Lívia Ferreira Ribeiro Bezerra  
 - Maria Clara Ferreira dos Santos  
@@ -85,8 +90,7 @@ Orientação: **Prof. Jeferson Salomão**
 
 ---
 
-## Observação
+## 📄 Observação
 
 Este projeto foi desenvolvido exclusivamente para fins acadêmicos como atividade final da disciplina de Laboratório de Banco de Dados.
-
 
