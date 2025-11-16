@@ -16,7 +16,7 @@ Criar um sistema funcional de gestão financeira capaz de:
 
 ---
 
-## Arquitetura da Solução
+##  Arquitetura da Solução
 
 A aplicação foi desenvolvida com uma arquitetura moderna baseada em três camadas:
 
@@ -30,7 +30,7 @@ Essa abordagem permite robustez, escalabilidade e clareza no fluxo de informaç�
 
 ---
 
-##  Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Backend
 - Java 17  
@@ -49,7 +49,7 @@ Essa abordagem permite robustez, escalabilidade e clareza no fluxo de informaç�
 
 ---
 
-##  Funcionalidades Principais
+## Funcionalidades Principais
 
 - Autenticação de usuários e controle de acesso por grupos.  
 - CRUD de entidades principais (empresas, produtos, vendas, clientes, fornecedores, insumos).  
@@ -73,7 +73,7 @@ O DER está disponível na pasta `/docs`.
 
 ---
 
-##  Equipe
+## Equipe
 
 - Lívia Ferreira Ribeiro Bezerra  
 - Maria Clara Ferreira dos Santos  
@@ -85,7 +85,8 @@ Orientação: **Prof. Jeferson Salomão**
 
 ---
 
-##  Observação
+## Observação
 
 Este projeto foi desenvolvido exclusivamente para fins acadêmicos como atividade final da disciplina de Laboratório de Banco de Dados.
+
 
