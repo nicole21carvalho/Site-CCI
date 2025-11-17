@@ -2,7 +2,9 @@ package br.com.cci.model;
 
 import java.io.Serializable;
 
+@Document(collection = "usuarios")
 public class Usuario implements Serializable {
+    @Id
     private String id; // CHAR(15) do MySQL (USU...)
     private String nome;
     private String email;

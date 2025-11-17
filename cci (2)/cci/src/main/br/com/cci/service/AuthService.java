@@ -1,9 +1,9 @@
 package br.com.cci.service;
-
 import br.com.cci.dao.UsuarioDAO;
 import br.com.cci.model.LogAuditoria;
 import br.com.cci.model.Usuario;
 import br.com.cci.repository.LogAuditoriaRepository;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
