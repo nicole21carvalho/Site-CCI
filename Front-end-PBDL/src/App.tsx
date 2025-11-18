@@ -9,7 +9,8 @@ import './index.css';
 
 function App() {
   return (
-    <div className="App">
+    <div className="App" style={{ minHeight: '100vh', background: '#f5f5f5' }}>
+      <h1 style={{ padding: '20px', color: '#333' }}>Sistema Financeiro - Teste</h1>
       <Routes>
         <Route path="/" element={<LoginPage />} />
         <Route path="/registro" element={<PaginaRegistro />} />
@@ -29,7 +30,7 @@ function App() {
           element={<RotaProtegida elemento={<PaginaRelatorios />} />} 
         />
         
-        <Route path="*" element={<h1>404 | Não Encontrado</h1>} />
+        <Route path="*" element={<h1 style={{ padding: '20px' }}>404 | Não Encontrado</h1>} />
       </Routes>
     </div>
   );

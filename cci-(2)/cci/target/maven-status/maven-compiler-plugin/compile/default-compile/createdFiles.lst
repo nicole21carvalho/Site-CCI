@@ -1,0 +1,13 @@
+br\com\cci\controller\AuthController.class
+br\com\cci\dao\UsuarioDAO.class
+br\com\cci\controller\TransacaoController.class
+br\com\cci\service\AuthService.class
+br\com\cci\model\Transacao.class
+br\com\cci\CciApplication.class
+br\com\cci\dao\TransacaoDAO.class
+br\com\cci\controller\AuthController$LoginRequest.class
+br\com\cci\model\Usuario.class
+br\com\cci\model\LogAuditoria.class
+br\com\cci\repository\LogAuditoriaRepository.class
+br\com\cci\service\TransacaoService.class
+br\com\cci\config\SecurityConfig.class
