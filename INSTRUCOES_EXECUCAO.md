@@ -33,8 +33,8 @@ O MongoDB será conectado automaticamente ao banco `CCI_database` na URI `mongod
 Execute o comando abaixo na pasta do backend:
 
 ```powershell
-cd "C:\Users\pedroblima\Desktop\novo\Site-CCI\cci-(2)\cci"
-.\.mvn\apache-maven-3.9.6\bin\mvn.cmd clean spring-boot:run -DskipTests
+cd "caminho\do\projeto\cci-(2)\cci"
+.\apache-maven-3.9.6\bin\mvn.cmd spring-boot:run
 ```
 
 Acesse: **http://localhost:8080**
